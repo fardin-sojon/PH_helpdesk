@@ -7,7 +7,7 @@ const Toggles_Btns = ({toggle, setToggle}) => {
     
     return (
         <Container>
-          <div className='text-right mb-12'>
+          <div className='text-right mb-12 mr-5'>
 
       {
         btns.map((btn, ind)=>{
